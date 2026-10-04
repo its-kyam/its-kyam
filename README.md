@@ -1,3 +1,5 @@
 # HEY THERE, IM KYAM
 
-I usually work with rust.
+A part-time open-source developer, who usually works with TypeScript or Rust.
+
+I like making things from scratch, experimenting with systems, frameworks, and tools, and keeping projects clean and simple. I absolutely write all my code myself.
